@@ -1,0 +1,77 @@
+body {
+  background-color:#7fffd4; 
+  font-family: Arial; 
+  margin: 0; 
+  padding: 0;
+}
+nav {
+  background-color: rgb(8, 23, 85);
+  padding: 1em; 
+  text-align: center;
+  }
+nav a { 
+  margin: 0 15px;
+  color: antiquewhite ; 
+  text-decoration: none; 
+  font-weight: bold;
+  }
+nav h1{
+  font-size: 300%;
+  font-family:'Trajan Color';
+  color: gold;
+  }
+b a{
+color: orange;
+}
+marquee {
+  word-spacing: 0.19cm; 
+  color:white; 
+  weight: bold; 
+  font-size:medium; 
+  background-color:black; 
+  padding-top: 0.59%; 
+  padding-bottom: 0.59%;
+  }
+.advertise.img{
+        size:auto; 
+        align-content: center; 
+        padding-left: 50%;
+        }
+        main {
+        padding: auto; 
+        text-align: center;
+        }
+section.advertise {
+         mask-image: none; 
+         background-image:url(./image/ucat.jpg);
+         animation: fadeInSlide 1s ease-out both;
+         }
+@keyframes fadeInSlide {
+  0% { opacity: 0; transform:translateY(50px); }
+  100% { opacity: 1; transform: translateY(0); }
+  }     
+h2 {
+  font: size 5000%;
+  color:white;
+  }
+.button_1{
+  height:38px;
+  background:linear-gradient(yellow, gold, yellow, gold, black);
+  border-radius:30px;
+  padding-left: 20px;
+  padding-right:20px;
+  color:#ffffff;
+  margin: 0.59cm;
+  text-align: center;
+  padding-bottom: 30px;
+  margin-left: 20%;
+  paragraph: center;
+  }
+
+              
+footer {
+  padding: 1%;
+  text-align: center; 
+  color: rgb(250, 250, 249); 
+  background-color: rgb(8, 23, 85);
+  }
